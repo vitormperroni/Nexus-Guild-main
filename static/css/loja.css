@@ -1,0 +1,84 @@
+/* =========================================
+   PÁGINA DA LOJA E PRODUTOS
+========================================= */
+
+.produtos-grid {
+    display: grid;
+    /* Grid responsivo automático: cria colunas de no mínimo 300px */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.produto-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.produto-card .card-content {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Faz o conteúdo preencher o espaço restante */
+}
+
+.produto-card .descricao {
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+    flex-grow: 1; /* Empurra o preço e o botão para o fundo do card */
+}
+
+.produto-card .preco {
+    font-size: 1.5rem;
+    font-weight: 700;
+    font-family: "Orbitron", sans-serif;
+    color: var(--cinza); /* Cor neutra já que está esgotado */
+    margin-bottom: 1.5rem;
+    text-decoration: line-through; /* Risca o preço para dar ênfase que não pode comprar */
+}
+
+/* --- ESTILOS DE ITEM ESGOTADO --- */
+
+.badge-esgotado {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: #E63946; /* Vermelho alerta */
+    color: var(--branco);
+    padding: 0.4rem 1rem;
+    border-radius: var(--radius);
+    font-family: "Orbitron", sans-serif;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    z-index: 10;
+    box-shadow: 0 4px 10px rgba(230, 57, 70, 0.4);
+    pointer-events: none;
+}
+
+/* Aplica um filtro preto e branco na imagem do produto esgotado */
+.produto-card.esgotado img {
+    opacity: 0.6;
+    filter: grayscale(100%);
+    transition: var(--transition);
+}
+
+.produto-card.esgotado:hover img {
+    opacity: 0.6;
+    filter: grayscale(70%);
+}
+
+/* Estilo do botão desativado */
+.btn-esgotado {
+    background: var(--preto);
+    border: 1px solid var(--cinza-escuro);
+    color: var(--cinza-escuro);
+    cursor: not-allowed;
+    width: 100%;
+}
+
+.btn-esgotado:hover {
+    transform: none; /* Remove a animação de subir padrão do .btn */
+    box-shadow: none; /* Remove o brilho padrão do .btn */
+}

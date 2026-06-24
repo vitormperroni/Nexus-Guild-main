@@ -1,0 +1,198 @@
+/* =========================================
+   1. HERO SECTION (Topo do site - RESTAURADO)
+   ========================================= */
+.rpg-hero {
+    padding: clamp(4rem, 10vw, 8rem) clamp(1rem, 5vw, 2rem);
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(rgba(0,0,0,.75), rgba(0,0,0,.85)), url('../img/heroes/rpg-banner.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.rpg-tag{
+    display: inline-block;
+    padding: .6rem 1.2rem;
+    border-radius: 999px;
+    background: rgba(109,0,252,.15);
+    color: var(--azul-claro);
+    border: 1px solid rgba(109,0,252,.4);
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+}
+
+.rpg-hero h1 {
+    font-size: clamp(2rem, 5vw + 1rem, 4rem); 
+    font-family: "Orbitron", sans-serif;
+    margin-bottom: 1.5rem;
+}
+
+.rpg-hero p{
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.8;
+    color: var(--cinza-claro);
+    margin-bottom: 2rem;
+}
+
+/* =========================================
+   2. ESTRUTURA GERAL DA SEÇÃO DE NOTÍCIAS
+   ========================================= */
+
+   /* 1. ESTRUTURA GERAL DA SEÇÃO */
+.noticias {
+    padding: 40px 20px;
+    max-width: 1300px; 
+    margin: 0 auto;    
+    display: flex;
+    /* AQUI ESTÁ A MÁGICA: nowrap impede que os itens caiam para a linha de baixo */
+    flex-wrap: nowrap; 
+    gap: 20px; /* Reduzi o gap para as colunas não ficarem tão espremidas em telas menores */
+    align-items: flex-start;
+}
+
+/* 2. COLUNA DA ESQUERDA (Notícias) */
+.lista-noticias {
+    /* flex: crescer(grow) encolher(shrink) tamanho-base(basis) */
+    /* 3 1 0 significa que ela vai tentar ocupar 3 partes do espaço disponível (aprox. 75%) */
+    flex: 3 1 0; 
+    min-width: 0; /* Previne que conteúdos muito grandes estourem o limite da coluna */
+    display: flex;
+    flex-direction: column;
+    gap: 25px; 
+}
+
+/* =========================================
+   3. O SEU CARD DARK ORIGINAL
+   ========================================= */
+.noticia-container {
+    background-color: #1a1a1a; 
+    border: 2px solid transparent; 
+    border-radius: 8px; 
+    padding: 20px;
+    
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 25px;           
+    align-items: center; 
+    position: relative; 
+    overflow: hidden;   
+    transition: all 0.3s ease;
+}
+
+.noticia-container:hover {
+    border-color: #1d08dd; 
+    transform: translateY(-8px); 
+    background-color: #222222; 
+    box-shadow: 0 10px 25px rgba(29, 8, 221, 0.4); 
+}
+
+.noticia-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -150%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(
+        to right,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 255, 255, 0.15) 50%,
+        rgba(255, 255, 255, 0) 100%
+    );
+    transform: skewX(-25deg); 
+    transition: none;
+}
+
+.noticia-container:hover::before {
+    left: 150%;
+    transition: all 0.6s ease-in-out;
+}
+
+/* =========================================
+   4. A IMAGEM E TEXTO DA NOTÍCIA
+   ========================================= */
+.noticia-imagem {
+    flex: 1 1 200px; 
+    max-width: 300px; 
+    height: 180px;    
+    object-fit: cover;
+    border-radius: 6px; 
+    transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.noticia-container:hover .noticia-imagem {
+    transform: scale(1.05); 
+    filter: brightness(1.1); 
+}
+
+.noticia-conteudo {
+    flex: 999 1 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.noticia-conteudo h2 {
+    background: linear-gradient(45deg, #00D6FC, #6d00fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.4rem;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.noticia-conteudo p {
+    color: #cccccc;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin: 0 0 10px 0;
+}
+
+/* =========================================
+   5. A BARRA DE ANÚNCIOS
+   ========================================= */
+.sidebar-anuncios {
+    /* 1 1 0 significa que ela vai tentar ocupar 1 parte do espaço disponível (aprox. 25%) */
+    flex: 1 1 0; 
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 25px; 
+    position: sticky;
+    top: 110px;
+}
+
+.anuncio-card {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    color: #3d3c3c;
+    font-size: 11px;
+    font-weight: 300;
+}
+
+.tag-publicidade {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.75rem;
+    color: #00D6FC; 
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.anuncio-card img {
+    width: 100%; 
+    height: auto;
+    border-radius: 8px;
+    border: 1px solid rgba(109,0,252,.4); 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.anuncio-card img:hover {
+    transform: scale(1.03); 
+    box-shadow: 0 0 15px rgba(0, 214, 252, 0.3); 
+}

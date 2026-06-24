@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPG</title>
+    <meta name="description"
+        content="Portal dedicado a videogames, RPGs, jogos de tabuleiro, notícias e comunidade geek.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="../static/img/logo/logo1.png" type="image/png">
+    <link rel="stylesheet" href="../static/css/global.css">
+    <link rel="stylesheet" href="../static/css/rpg.css">
+    <link rel="stylesheet" href="../static/css/responsive.css">
+
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="../index.html" class="logo">
+                <img src="../static/img/logo/logo1.png" alt="Logo Nexus Guild">
+            </a>
+
+            <div class="menu-mobile">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <ul class="menu">
+                <li>
+                    <a href="../index.html">
+                        Home
+                    </a>
+                </li>
+                <li class="dropdown">
+                    <a href="#">
+                        Jogos
+                    </a>
+                    <ul class="submenu">
+
+                        <li>
+                            <a href="../pages/rpg.html">
+                                RPG
+                            </a>
+                        </li>
+                        <li>
+                            <a href="../pages/tabuleiro.html">
+                                Jogos de Tabuleiro
+                            </a>
+                        </li>
+                        <li>
+                            <a href="../pages/loja.html">
+                                Loja
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#">
+                        Comunidade
+                    </a>
+                    <ul class="submenu">
+                        <li>
+                            <a href="../pages/noticias.html">
+                                Notícias
+                            </a>
+                        </li>
+
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#">
+                        Wiki
+                    </a>
+                    <ul class="submenu">
+                        <li>
+                            <a href="../pages/personagens.html">
+                                Personagens
+                            </a>
+                        </li>
+
+                    </ul>
+                </li>
+                <li>
+                    <a href="../pages/contato.html">
+                        Contato
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+
+        
+        <section class="rpg-hero">
+
+            <div class="container">
+
+                <span class="rpg-tag">
+                     Nexus Guild RPG
+                </span>
+
+                <h1>
+                    A aventura começa com uma escolha.
+                </h1>
+
+                <p>
+                    Reúna seus aliados, prepare seus dados e escreva sua lenda.
+                    Mundos fantásticos aguardam aqueles corajosos o suficiente
+                    para responder à pergunta mais importante do RPG:
+                    <strong>"O que você faz?"</strong>
+                </p>
+
+                <a href="#classes" class="btn">
+                     Iniciar Jornada
+                </a>
+
+            </div>
+
+        </section>
+
+        
+
+        <section class="classes" id="classes">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <h2>Escolha sua Classe</h2>
+
+                    <p>
+                        Cada herói trilha um caminho diferente.
+                        Qual será o seu?
+                    </p>
+
+                </div>
+
+                <div class="classes-grid">
+
+                    <article class="classe-card">
+
+                        <div class="classe-icon">
+                            <img src="../static/img/icons/shield.png" alt="escudo">
+                        </div>
+
+                        <h3>Guerreiro</h3>
+
+                        <p>
+                            Mestres do combate corpo a corpo e da resistência.
+                        </p>
+
+                    </article>
+
+                    <article class="classe-card">
+
+                        <div class="classe-icon">
+                            <img src="../static/img/icons/wizard.png" alt="escudo">
+                        </div>
+
+                        <h3>Mago</h3>
+
+                        <p>
+                            Manipulam forças arcanas capazes de mudar destinos.
+                        </p>
+
+                    </article>
+
+                    <article class="classe-card">
+
+                        <div class="classe-icon">
+                            <img src="../static/img/icons/courage.png" alt="escudo">
+                        </div>
+
+                        <h3>Ladino</h3>
+
+                        <p>
+                            Especialistas em furtividade e precisão letal.
+                        </p>
+
+                    </article>
+
+                    <article class="classe-card">
+
+                        <div class="classe-icon">
+                            <img src="../static/img/icons/heart.png" alt="escudo">
+                        </div>
+
+                        <h3>Clérigo</h3>
+
+                        <p>
+                            Canalizam o poder divino para proteger aliados.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        
+
+        <section class="gerador">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <h2>Crie seu Aventureiro</h2>
+
+                    <p>
+                        Deixe o destino decidir quem você será.
+                    </p>
+
+                </div>
+
+                <div class="gerador-box">
+
+                    <button id="gerarPersonagem" class="btn">
+
+                        🎲 Gerar Personagem
+
+                    </button>
+
+                    <div id="resultadoPersonagem">
+
+                        <h3>
+                            Seu aventureiro aparecerá aqui.
+                        </h3>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        
+
+        <section class="sistemas">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <h2>Sistemas em Destaque</h2>
+
+                </div>
+
+                <div class="grimorio-grid">
+
+                    <article class="grimorio">
+
+                        <div class="grimorio-front">
+
+                            📖
+
+                            <h3>Dungeons & Dragons</h3>
+
+                        </div>
+
+                        <div class="grimorio-back">
+
+                            <p>Fantasia Medieval</p>
+
+                            <p>Dificuldade ★★★☆☆</p>
+
+                            <p>Combate ★★★★★</p>
+
+                            <p>Interpretação ★★★☆☆</p>
+
+                        </div>
+
+                    </article>
+
+                    <article class="grimorio">
+
+                        <div class="grimorio-front">
+
+                            📘
+
+                            <h3>Call of Cthulhu</h3>
+
+                        </div>
+
+                        <div class="grimorio-back">
+
+                            <p>Horror Cósmico</p>
+
+                            <p>Dificuldade ★★★★☆</p>
+
+                            <p>Combate ★★☆☆☆</p>
+
+                            <p>Investigação ★★★★★</p>
+
+                        </div>
+
+                    </article>
+
+                    <article class="grimorio">
+
+                        <div class="grimorio-front">
+
+                            📕
+
+                            <h3>Tormenta 20</h3>
+
+                        </div>
+
+                        <div class="grimorio-back">
+
+                            <p>Fantasia Nacional</p>
+
+                            <p>Dificuldade ★★★☆☆</p>
+
+                            <p>Combate ★★★★☆</p>
+
+                            <p>Customização ★★★★★</p>
+
+                        </div>
+
+                    </article>
+
+                    <article class="grimorio">
+
+                        <div class="grimorio-front">
+
+                            📗
+
+                            <h3>Vampiro</h3>
+
+                        </div>
+
+                        <div class="grimorio-back">
+
+                            <p>Intriga Urbana</p>
+
+                            <p>Dificuldade ★★★★☆</p>
+
+                            <p>Combate ★★☆☆☆</p>
+
+                            <p>Interpretação ★★★★★</p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        
+
+        <section class="bestiario">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <h2>Criaturas Lendárias</h2>
+
+                </div>
+
+                <div class="bestiario-grid">
+
+                    <article class="monstro-card">
+
+                        <img src="../static/img/personagens/red.jpg" alt="Dragão Vermelho">
+
+                        <div class="monstro-overlay">
+
+                            <h3>🐉 Dragão Vermelho</h3>
+
+                            <p>
+                                Dominadores dos céus e destruidores de reinos.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                    <article class="monstro-card">
+
+                        <img src="../static/img/personagens/zoiudo.jpg" alt="Beholder">
+
+                        <div class="monstro-overlay">
+
+                            <h3>👁️ Beholder</h3>
+
+                            <p>
+                                Aberrações capazes de matar com o olhar.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                    <article class="monstro-card">
+
+                        <img src="../static/img/personagens/lich.jpg" alt="Lich">
+
+                        <div class="monstro-overlay">
+
+                            <h3>💀 Lich</h3>
+
+                            <p>
+                                Magos que desafiaram a própria morte.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                    <article class="monstro-card">
+
+                        <img src="../static/img/personagens/aranha.jpg" alt="Aranha Gigante">
+
+                        <div class="monstro-overlay">
+
+                            <h3>🕷️ Aranha Gigante</h3>
+
+                            <p>
+                                Predadoras silenciosas das profundezas.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="d20-section">
+
+            <div class="container">
+
+                <div class="d20-box">
+
+                    <div class="d20-icon">
+
+                        🎲
+
+                    </div>
+
+                    <h2>
+
+                        O Destino Está em Suas Mãos
+
+                    </h2>
+
+                    <button id="rolarD20" class="btn">
+
+                        Rolar D20
+
+                    </button>
+
+                    <div id="resultadoD20">
+
+                        Clique para descobrir seu destino.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="cta-rpg">
+
+            <div class="container">
+
+                <h2>
+
+                    Toda campanha começa com desconhecidos.
+                    Toda lenda começa com coragem.
+
+                </h2>
+
+                <p>
+
+                    Qual será a sua história?
+
+                </p>
+
+                <a href="#" class="btn">
+
+                    🎲 Começar Nova Campanha
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Nexus Guild</h3>
+                <p>
+                    Portal geek focado em videogames,
+                    RPG e cultura pop.
+                </p>
+            </div>
+            <div class="footer-col">
+                <h3>Links</h3>
+                <ul>
+                    <li>
+                        <a href="../index.html">Home</a>
+                    </li>
+                    <li>
+                        <a href="noticias.html">Notícias</a>
+                    </li>
+                    <li>
+                        <a href="personagens.html">Wiki</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contato</h3>
+                <ul>
+                    <li>
+                        contato@nexusguild.com
+                    </li>
+                    <li>
+                        Porto Alegre - RS
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-copy">
+            © 2026 Nexus Guild - Todos os direitos reservados.
+        </div>
+    </footer>
+
+    <script src="../static/js/menu.js"></script>
+    <script src="../static/js/carrossel.js"></script>
+
+</body>
+
+</html>

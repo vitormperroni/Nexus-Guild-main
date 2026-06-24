@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogos de Tabuleiro</title>
+    <meta name="description"
+        content="Portal dedicado a videogames, RPGs, jogos de tabuleiro, notícias e comunidade geek.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="../static/img/logo/Logo1.png" type="image/png">
+    <link rel="stylesheet" href="../static/css/global.css">
+    <link rel="stylesheet" href="../static/css/tabuleiro.css">
+    <link rel="stylesheet" href="../static/css/responsive.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            
+            <script>
+                document.addEventListener('DOMContentLoaded', () => {
+                    const botoesFiltro = document.querySelectorAll('.btn-filter');
+                    const cardsJogos = document.querySelectorAll('.game-card');
+
+                    botoesFiltro.forEach(botao => {
+                        botao.addEventListener('click', () => {
+
+                            document.querySelector('.btn-filter.active').classList.remove('active');
+                            botao.classList.add('active');
+                            const categoriaSelecionada = botao.textContent.trim();
+                            cardsJogos.forEach(card => {
+                                const categoriaCard = card.querySelector('.game-category').textContent.trim();
+
+                                if (categoriaSelecionada === 'Todos' || categoriaCard === categoriaSelecionada) {
+                                    card.style.display = 'flex'; // Mostra o jogo (ajuste para block se quebrar seu layout)
+                                } else {
+                                    card.style.display = 'none'; // Esconde o jogo
+                                }
+                            });
+                        });
+                    });
+                });
+            </script>
+
+            <a href="../index.html" class="logo">
+                <img src="../static/img/logo/Logo1.png" alt="Logo Nexus Guild">
+            </a>
+
+            <div class="menu-mobile">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <ul class="menu">
+                <li>
+                    <a href="../index.html">
+                        Home
+                    </a>
+                </li>
+                <li class="dropdown">
+                    <a href="#">
+                        Jogos
+                    </a>
+                    <ul class="submenu">
+
+                        <li>
+                            <a href="../pages/rpg.html">
+                                RPG
+                            </a>
+                        </li>
+                        <li>
+                            <a href="../pages/tabuleiro.html">
+                                Jogos de Tabuleiro
+                            </a>
+                        </li>
+                        <li>
+                            <a href="../pages/loja.html">
+                                Loja
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#">
+                        Comunidade
+                    </a>
+                    <ul class="submenu">
+                        <li>
+                            <a href="../pages/noticias.html">
+                                Notícias
+                            </a>
+                        </li>
+
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#">
+                        Wiki
+                    </a>
+                    <ul class="submenu">
+                        <li>
+                            <a href="../pages/personagens.html">
+                                Personagens
+                            </a>
+                        </li>
+
+                    </ul>
+                </li>
+                <li>
+                    <a href="../pages/contato.html">
+                        Contato
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero-boardgames">
+            <div class="hero-content">
+                <h1>Jogos de Tabuleiro</h1>
+                <p>Descubra novos mundos, estratégias épicas e junte sua guilda para a próxima partida.</p>
+            </div>
+        </section>
+
+        <section class="filters-container">
+            <button class="btn-filter active">Todos</button>
+            <button class="btn-filter">Estratégia</button>
+            <button class="btn-filter">Cooperativo</button>
+            <button class="btn-filter">Party Games</button>
+        </section>
+
+        <section class="games-grid-container">
+
+            <div class="game-card">
+                <div class="game-image">
+                    <img src="../static/img/jogos/war.webp" alt="twister">
+                    <span class="game-category">Cooperativo</span>
+                </div>
+                <div class="game-info">
+                    <h2>WAR</h2>
+
+                    <p>War é um clássico jogo de estratégia e conquista territorial em que os jogadores comandam
+                        exércitos e disputam o controle de continentes e países ao redor do mundo. Com batalhas
+                        decididas por dados e planejamento tático, o objetivo é cumprir missões secretas ou dominar
+                        territórios, combinando sorte, estratégia e diplomacia para alcançar a vitória.
+                    </p>
+
+                    <div class="game-rating">
+                        <span class="stars"> <img class="estrela" src="../static/img/icons/stars.png"> </span>
+                        <span class="score"> 4.8/5 </span>
+                    </div>
+
+                    <div class="game-meta">
+                        <span> <img class="pessoas" src="../static/img/icons/group.png"> 3-6 Jogadores</span>
+                        <span><img class="pessoas" src="../static/img/icons/clock.png"> 120-240min </span>
+                    </div>
+                    <a href="#" class="btn-game-details">COMPRAR AGORA</a>
+                </div>
+            </div>
+
+            <div class="game-card">
+                <div class="game-image">
+                    <img src="../static/img/jogos/twister.jpg" alt="twister">
+                    <span class="game-category">Cooperativo</span>
+                </div>
+                <div class="game-info">
+                    <h2>Twister</h2>
+
+                    <p>Twister é um divertido jogo de festa que desafia os jogadores a posicionarem mãos e pés em
+                        círculos coloridos indicados por uma roleta. Conforme a partida avança, os participantes ficam
+                        cada vez mais enrolados em posições inusitadas, e vence quem conseguir manter o equilíbrio sem
+                        cair ou tocar o chão com outra parte do corpo.
+                    </p>
+
+                    <div class="game-rating">
+                        <span class="stars"> <img class="estrela" src="../static/img/icons/stars.png"> </span>
+                        <span class="score"> 4.4/5 </span>
+                    </div>
+
+                    <div class="game-meta">
+                        <span> <img class="pessoas" src="../static/img/icons/group.png"> 2-4 Jogadores</span>
+                        <span><img class="pessoas" src="../static/img/icons/clock.png"> 10-30min </span>
+                    </div>
+                    <a href="#" class="btn-game-details">COMPRAR AGORA</a>
+                </div>
+            </div>
+
+
+
+
+
+            <div class="game-card">
+                <div class="game-image">
+                    <img src="../static/img/jogos/perfil.webp" alt="PERFIL 8">
+                    <span class="game-category">Party Games</span>
+                </div>
+                <div class="game-info">
+                    <h2>PERFIL 8</h2>
+                    <p>Perfil é um jogo de perguntas e dedução em que os jogadores tentam descobrir uma pessoa, lugar,
+                        objeto ou acontecimento a partir de várias dicas fornecidas ao longo da rodada. Quanto menos
+                        pistas forem necessárias para acertar a resposta, mais pontos o jogador ganha. É um jogo que
+                        estimula conhecimentos gerais, raciocínio e interpretação.</p>
+
+
+                    <div class="game-rating">
+                        <span class="stars"> <img class="estrela" src="../static/img/icons/stars.png"> </span>
+                        <span class="score"> 4.5/5 </span>
+                    </div>
+
+                    <div class="game-meta">
+                        <span> <img class="pessoas" src="../static/img/icons/group.png"> 2-6 Jogadores</span>
+                        <span><img class="pessoas" src="../static/img/icons/clock.png"> 30-90min </span>
+                    </div>
+                    <a href="#" class="btn-game-details">COMPRAR AGORA</a>
+                </div>
+            </div>
+
+            <div class="game-card">
+                <div class="game-image">
+                    <img src="../static/img/jogos/detetive.jpg" alt="detetive">
+                    <span class="game-category">Estratégia</span>
+                </div>
+                <div class="game-info">
+                    <h2>Detetive</h2>
+                    <p>Detetive é um clássico jogo de mistério e investigação em que os jogadores assumem o papel de
+                        detetives para descobrir quem cometeu um crime, qual arma foi utilizada e em qual cômodo da
+                        mansão o crime aconteceu. Utilizando pistas, dedução lógica e eliminação de possibilidades,
+                        vence quem solucionar o caso primeiro.</p>
+
+                    <div class="game-rating">
+                        <span class="stars"> <img class="estrela" src="../static/img/icons/stars.png"> </span>
+                        <span class="score"> 4.6/5 </span>
+                    </div>
+
+                    <div class="game-meta">
+                        <span><img class="pessoas" src="../static/img/icons/group.png"> 3-8 Jogadores</span>
+                        <span><img class="pessoas" src="../static/img/icons/clock.png"> 45-90min</span>
+                    </div>
+                    <a href="#" class="btn-game-details">COMPRAR AGORA</a>
+                </div>
+            </div>
+            <div class="game-card">
+                <div class="game-image">
+                    <img src="../static/img/jogos/jogodavida.jpg" alt="Jogo da Vida">
+                    <span class="game-category">Estratégia</span>
+                </div>
+                <div class="game-info">
+                    <h2>Jogo da Vida</h2>
+                    <p>Jogo da Vida é um jogo de tabuleiro que simula as diferentes etapas da vida, desde a escolha de
+                        uma carreira até a aposentadoria. Ao longo da partida, os jogadores tomam decisões sobre
+                        estudos, trabalho, família e finanças, acumulando patrimônio e experiências. Vence quem terminar
+                        a jornada com a melhor combinação de riqueza e conquistas.</p>
+
+
+                    <div class="game-rating">
+                        <span class="stars"> <img class="estrela" src="../static/img/icons/stars.png"> </span>
+                        <span class="score"> 4.3/5 </span>
+                    </div>
+                    <div class="game-meta">
+                        <span><img class="pessoas" src="../static/img/icons/group.png"> 2-6 Jogadores</span>
+                        <span><img class="pessoas" src="../static/img/icons/clock.png"> 60-120min</span>
+                    </div>
+                    <a href="#" class="btn-game-details">COMPRAR AGORA </a>
+                </div>
+            </div>
+            <div class="game-card">
+                <div class="game-image">
+                    <img src="../static/img/jogos/banco-imobiliario.png" alt="Banco banco-imobiliario">
+                    <span class="game-category">Estratégia</span>
+                </div>
+                <div class="game-info">
+                    <h2>Banco Imobiliario</h2>
+                    <p>Banco Imobiliário é um clássico jogo de negociação e administração financeira em que os jogadores
+                        compram, vendem e desenvolvem propriedades para aumentar sua fortuna. O objetivo é administrar
+                        seus recursos de forma estratégica, cobrar aluguéis dos adversários e levá-los à falência,
+                        tornando-se o jogador mais rico do tabuleiro.</p>
+
+
+                    <div class="game-rating">
+                        <span class="stars"> <img class="estrela" src="../static/img/icons/stars.png"> </span>
+                        <span class="score"> 4.7/5 </span>
+                    </div>
+                    <div class="game-meta">
+                        <span><img class="pessoas" src="../static/img/icons/group.png"> 2-6 Jogadores</span>
+                        <span><img class="pessoas" src="../static/img/icons/clock.png"> 60-180min</span>
+                    </div>
+                    <a href="#" class="btn-game-details">COMPRAR AGORA</a>
+                </div>
+            </div>
+
+        </section>
+
+
+    </main>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h2>Nexus Guild</h2>
+                <p>
+                    Portal geek focado em videogames,
+                    RPG e cultura pop.
+                </p>
+            </div>
+            <div class="footer-col">
+                <h3>Links</h3>
+                <ul>
+                    <li>
+                        <a href="../index.html">Home</a>
+                    </li>
+                    <li>
+                        <a href="noticias.html">Notícias</a>
+                    </li>
+                    <li>
+                        <a href="personagens.html">Wiki</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contato</h3>
+                <ul>
+                    <li>
+                        contato@nexusguild.com
+                    </li>
+                    <li>
+                        Porto Alegre - RS
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-copy">
+            © 2026 Nexus Guild - Todos os direitos reservados.
+        </div>
+    </footer>
+
+    <script src="../static/js/menu.js"></script>
+</body>
+
+</html>

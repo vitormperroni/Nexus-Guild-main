@@ -1,0 +1,191 @@
+/* Estilização da Página de Tabuleiros */
+.hero-boardgames {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)),
+        url('../static/img/hero-bg.jpg') no-repeat center center/cover;
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom: 3px solid #0086FC;
+}
+
+.hero-boardgames h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2.5rem;
+    color: #fff;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.filters-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 30px 20px;
+    flex-wrap: wrap;
+}
+
+.btn-filter {
+    font-family: 'Poppins', sans-serif;
+    background: #1a1a1a;
+    color: #fff;
+    border: 1px solid #333;
+    padding: 8px 18px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.btn-filter.active,
+.btn-filter:hover {
+    background: #0086FC;
+    border-color: #0086FC;
+}
+
+/* Grid de Cards */
+.games-grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px 60px;
+    
+}
+
+.game-card {
+    background: #111;
+    border: 1px solid #222;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(25, 0, 255, 0.2);
+    border-color: #0086FC;
+}
+
+.game-image {
+    position: relative;
+    height: 200px;
+    background: #222;
+}
+
+.game-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.game-category {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #0086FC;
+    color: #fff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.75rem;
+    padding: 4px 8px;
+    border-radius: 3px;
+}
+
+.game-info {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    gap: 12px;
+}
+
+.game-info h3 {
+    font-family: 'Orbitron', sans-serif;
+    color: #fff;
+    font-size: 1.4rem;
+    margin: 0;
+}
+
+.game-info p {
+    font-family: 'Poppins', sans-serif;
+    color: #bbb;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.game-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: #888;
+    font-family: 'Poppins', sans-serif;
+    
+    margin-top: auto;
+}
+
+
+.pessoas{
+    display: inline-block;
+    margin-right: 8px;
+    width: 15px;
+    height: auto;
+    vertical-align: middle;
+}
+
+.estrela{
+    display: inline-block;
+    margin-right: 8px;
+    width: 67px;
+    height: auto;
+    vertical-align: middle;
+}
+
+
+
+
+
+.btn-game-details {
+    margin-top: 15px;
+
+    background: transparent;
+    color: #fff;
+    border: 1px solid #0086FC;
+    padding: 10px;
+    border-radius: 4px;
+    text-decoration: none;
+    text-align: center;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.85rem;
+    transition: 0.3s;
+}
+
+.btn-game-details:hover {
+    background: #0086FC;
+}
+
+.game-rating {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 5px 0;
+}
+
+.stars {
+    color: #FFD700;
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+    text-shadow: 0 0 8px rgba(255, 215, 0, 0.6);
+}
+
+.score {
+    color: #fff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+
+

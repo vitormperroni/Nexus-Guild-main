@@ -1,0 +1,74 @@
+.geralt-hero{
+    padding: 6rem 2rem;
+    background:
+        linear-gradient(
+            rgba(0,0,0,.85),
+            rgba(0,0,0,.85)
+        ),
+        url('../img/wiki/witcher-bg.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.geralt-container{
+    display: grid;
+    grid-template-columns: 400px 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.geralt-card{
+    background: var(--preto-card);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+.geralt-card > img{
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+}
+
+.geralt-thumbnails{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 1rem;
+}
+
+.geralt-thumbnails img{
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: .3s;
+}
+
+.geralt-thumbnails img:hover{
+    border-color: #C0C0C0;
+    transform: scale(1.05);
+}
+
+.geralt-content h1{
+    font-family: "Orbitron", sans-serif;
+    font-size: 4rem;
+    margin-bottom: .5rem;
+}
+
+.geralt-content span{
+    display: inline-block;
+    margin-bottom: 2rem;
+    color: #C0C0C0;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.geralt-content p{
+    color: var(--cinza-claro);
+    line-height: 2;
+    margin-bottom: 1.5rem;
+    font-size: 1.05rem;
+}

@@ -1,0 +1,75 @@
+.kratos-hero{
+    padding: 6rem 2rem;
+    background:
+        linear-gradient(
+            rgba(0,0,0,.85),
+            rgba(0,0,0,.85)
+        ),
+        url('../img/wiki/gow-bg.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.kratos-container{
+    display: grid;
+    grid-template-columns: 400px 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.kratos-card{
+    background: var(--preto-card);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+.kratos-card > img{
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    transition: .4s;
+}
+
+.kratos-thumbnails{
+    display: flex;
+    gap: 10px;
+    padding: 1rem;
+    justify-content: center;
+}
+
+.kratos-thumbnails img{
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: .3s;
+}
+
+.kratos-thumbnails img:hover{
+    border-color: #C0392B;
+    transform: scale(1.05);
+}
+
+.kratos-content h1{
+    font-family: "Orbitron", sans-serif;
+    font-size: 4rem;
+    margin-bottom: .5rem;
+}
+
+.kratos-content span{
+    display: inline-block;
+    margin-bottom: 2rem;
+    color: #C0392B;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.kratos-content p{
+    color: var(--cinza-claro);
+    line-height: 2;
+    margin-bottom: 1.5rem;
+    font-size: 1.05rem;
+}
